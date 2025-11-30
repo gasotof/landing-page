@@ -1,0 +1,39 @@
+.body{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 90%;
+  margin: 20px auto;
+  border: 1px solid black;
+  background-color: rgb(250, 243, 243);
+  padding: 20px;
+  padding-bottom: 40px;
+  border-radius: 10px;
+}
+.body h1{
+  font-size: 3rem;
+  font-family: 'Gill Sans', sans-serif;  
+  font-weight: 400;
+  margin: 0;
+}
+.body p{
+  font-size: 1.2rem;
+  font-family: 'Gill Sans', sans-serif;
+  font-weight: 200;
+}
+.body button{
+  width: 100px;
+  height: 40px;
+  border-radius: 10px;
+  border: none;
+  background-color: rgb(192, 61, 61);
+}
+.body button a{
+  text-decoration: none;
+  color: white;
+  font-size: 1rem;
+}
+.body button:hover{
+  cursor: pointer;
+  background-color: rgb(231, 71, 46);
+}

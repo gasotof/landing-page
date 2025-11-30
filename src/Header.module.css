@@ -1,0 +1,43 @@
+.header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 10%;
+  border: 1px solid black;
+  background-color: rgb(190, 53, 53);
+}
+.header-title{
+  font-size: 2.5rem;
+  margin-left: 2rem;
+  font-family: 'Gill Sans', sans-serif;
+  font-weight: 400;
+}
+.header-title a{
+  color: white;
+  text-decoration: none;
+}
+.header-title a:hover{
+  color: black;
+}
+.menu-elements{
+  display: flex;
+  margin-right: 2rem;
+  list-style: none;
+  gap: 2rem;
+  font-family: 'Gill Sans', sans-serif;
+  font-weight: 300;
+}
+.element{
+  color: white;
+  font-size: 1.2rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+.element:hover{
+  color: black;
+}
+
+
+
+

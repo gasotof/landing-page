@@ -1,0 +1,35 @@
+.card{
+    width: 300px;
+    height: 470px;
+    border: 1px solid black;
+    padding: 20px;
+    border-radius: 10px;
+}
+.card img{
+    width: 100%;
+    border-radius: 10px;
+}
+.card h2{
+    font-size: 1.4rem;
+    font-family: 'Gill Sans', sans-serif;
+    color:rgb(217, 64, 64);
+}
+.card p{
+    font-size: 1rem;
+    font-family: 'Gill Sans', sans-serif;
+    font-weight: 100;
+}
+.card button{
+    font-size: 1rem;
+    font-family: 'Gill Sans', sans-serif;
+}
+.card button a{
+    text-decoration: none;
+    color: black;
+}
+.card button a:hover{
+    color: rgb(147, 82, 82);
+    cursor: pointer;
+}
+
+    
